@@ -48,3 +48,11 @@ actually matter once an app leaves a tutorial and becomes a real product:
 - **Debugging from evidence, not font tables or documentation alone.** More than one
   bug in these write-ups was only understood by pulling device screenshots and
   inspecting pixels — the fix that looks obvious in hindsight rarely was, on paper.
+
+## Get in Touch
+
+**[github.com/lqji](https://github.com/lqji)**
+
+---
+
+Ahmed Abdullah
