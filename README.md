@@ -21,3 +21,11 @@ engineering problems solved — no source code included.
     <td align="center"><b><a href="https://github.com/lqji/type-faster-showcase">Type Faster</a></b></td>
   </tr>
 </table>
+
+## At a Glance
+
+| Project | What it is | Stack | Status |
+|---|---|---|---|
+| [Tanweer — iOS](https://github.com/lqji/tanweer-ios-showcase) | Quran reader, prayer times & Qiblah, Azkar | Swift, SwiftUI, CoreData, WidgetKit | [Live on the App Store](https://apps.apple.com/om/app/tanweer-enlighten-your-life/id6773591303) |
+| [Tanweer — Android](https://github.com/lqji/tanweer-android-showcase) | Pixel-parity port of Tanweer | Kotlin, Jetpack Compose, Hilt, Glance | In final release QA |
+| [Type Faster](https://github.com/lqji/type-faster-showcase) | Typing test with Smart Coach + live multiplayer racing | React, Vite, Supabase, Capacitor | Native builds signed, web in dev |
