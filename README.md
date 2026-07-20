@@ -25,7 +25,7 @@ Tanweer for iOS is a Quran reader with prayer times and Qiblah direction, built 
 
 Tanweer for Android is the same app rebuilt in Kotlin and Jetpack Compose, matched to the iOS version screen for screen, currently finishing its release pass.
 
-Type Faster is a typing test with personalized coaching and live multiplayer racing, built with React and Supabase, with native iOS and Android builds already signed.
+Type Faster is a typing test with personalized coaching and live multiplayer racing, built with React and Supabase, with native iOS and Android builds already signed. You can try it at https://clartagency.com/type-faster
 
 ## How I work
 
