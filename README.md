@@ -21,7 +21,7 @@ The projects below are closed source. Each linked repo is a documentation only c
 
 ## At a glance
 
-Tanweer for iOS is a Quran reader with prayer times and Qiblah direction, built with Swift and SwiftUI, live on the App Store.
+Tanweer for iOS is a Quran reader with prayer times and Qiblah direction, built with Swift and SwiftUI. You can download it at https://apps.apple.com/om/app/tanweer-enlighten-your-life/id6773591303
 
 Tanweer for Android is the same app rebuilt in Kotlin and Jetpack Compose, matched to the iOS version screen for screen, currently finishing its release pass.
 
